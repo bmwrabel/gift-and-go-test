@@ -58,8 +58,6 @@ public class CsvService {
                 }
 
                 log.info("All {} records passed validation", rows.size());
-            } else {
-                log.debug("Validation is disabled, skipping validation step");
             }
 
             return rows;
